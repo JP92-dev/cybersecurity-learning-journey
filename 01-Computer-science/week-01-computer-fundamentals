@@ -1,0 +1,59 @@
+# Week 01 - Computer Science Fundamentals
+
+## Learning Objectives
+
+Understand the basic components of computer systems
+and how they work together.
+
+## Topics Studied
+
+- Central Processing Unit (CPU)
+- Random Access Memory (RAM)
+- Storage devices
+- Operating systems
+- Hardware versus software
+- Introduction to algorithms
+- Computational thinking
+
+## Technical Notes
+
+### CPU
+The CPU executes instructions and processes data.
+
+### RAM
+RAM provides temporary memory for programs
+and processes currently running.
+
+### Storage
+Storage devices retain information when
+the computer is powered off.
+
+### Operating System
+An operating system manages hardware,
+software, files, and system resources.
+
+## Practical Exercises
+
+- Identify the CPU in my computer.
+- Identify installed RAM capacity.
+- Identify available storage.
+- Review Windows system information.
+
+## Skills Developed
+
+- Computer hardware fundamentals
+- Operating system fundamentals
+- Technical documentation
+- Problem-solving
+
+## Reflection
+
+Document what I learned, what challenged me,
+and what I want to improve.
+
+## Next Objectives
+
+- [ ] Begin Harvard CS50x
+- [ ] Study computational thinking
+- [ ] Learn introductory programming concepts
+- [ ] Document the next learning session
