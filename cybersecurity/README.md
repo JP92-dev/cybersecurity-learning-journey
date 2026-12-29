@@ -13,10 +13,11 @@ necessary to pursue a civilian cybersecurity career.
 
 ## Education
 
-- Bachelor's Degree ( Mechanical Engineering w/ AutoMotive preference )
+- Bachelor's Degree ( Mechanical Engineering w/ AutoMotive preference = COMPLETED )
 - Harvard CS50: Introduction to Computer Science ( Ongoing )
 - Harvard CS50: Introduction to Cybersecurity
 - Harvard CS50: Programming with Python
+- CISCO: Networking Academy
 
 ## Certifications - In Progress / Completed
 
